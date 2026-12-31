@@ -8,7 +8,7 @@
     <style>
         html {
             font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-            background: url("https://images.pexels.com/photos/12358219/pexels-photo-12358219.jpeg");
+            background: url("https://images.pexels.com/photos/35114677/pexels-photo-35114677.jpeg");
             background-position: center;
             background-size: cover;
             background-attachment: fixed;
@@ -17,10 +17,14 @@
             scrollbar-color: var(--primary-color) var(--background-layer-1);
         }
 
+        html > * {
+            scrollbar-color: var(--primary-color) transparent;
+        }
+
         :root {
-            --primary-color: #0f0;
-            --background-layer-1: rgb(106 0 0);
-            --background-layer-2: rgb(0 106 22);
+            --primary-color: #00cddd;
+            --background-layer-1: rgb(0 3 146);
+            --background-layer-2: rgb(0 90 89);
         }
 
         .MainContent {
@@ -31,7 +35,7 @@
             width: 100%;
             justify-items: center;
             color: white;
-            background-color: var(--background-layer-1);
+            background: linear-gradient(90deg, var(--background-layer-1), purple);
             border-radius: 15px;
             padding-block: 15px;
             margin-block: 10px;
@@ -138,19 +142,20 @@
             <div class="ThiagoNews">
                 <h2>Actualités</h2>
                 <div class="News">
+                    <h3>Nouvelle année, nouveau site</h3>
+                        <p>Bonne année ! Un nouveau site arrive en 2027, plus d'informations à son sujet seront disponibles le 2 mars.
+                    </p>
+                </div>
+                <div class="News">
+                    <h3>Fermeture de Torch Chat et Torch Chat Lite</h3>
+                        <p>Il sera bientôt plus possible d'utiliser Thiago Torch Chat et sa version Lite.
+                            <br>Veuillez utiliser <a href="https://thiagochat.netlify.app/">ThiagoChat Next</a> à la place.
+                    </p>
+                </div>
+                <div class="News">
                     <h3>Joyeux Noël</h3>
                     <p>Bonnes vacances et joyeuses fêtes de fin d'année !
                         <br>Le thème de Noël est enfin disponible sur Thiago0203.github.io.
-                    </p>
-                </div>
-                <div class="News">
-                    <h3>Nyagolo : c'est la fin !</h3>
-                        <p>Nyagolo n'est plus disponible car le créateur de <a href="https://github.com/ChatHivernal/Socialplace">Socialplace</a> (sur quoi est basé Nyagolo) a supprimé la licence et demande à tout les hébergeurs d'instances de les supprimer.
-                    </p>
-                </div>
-                <div class="News">
-                    <h3>Nyagolo est disponible</h3>
-                        <p>Découvrez Nyagolo, un site basé sur SocialPlace disponible sur <a href="https://nyagolo.thiago0203.dpdns.org/">nyagolo.thiago0203.dpdns.org</a>.
                     </p>
                 </div>
             </div>
@@ -165,7 +170,7 @@
                 <div class="WebsiteCategory">
                     <h3>Réseaux sociaux</h3>
                     <div class="WebsitesCatalog" style="place-self: center;">
-                        <i style="padding-bottom: 10px;">Aucun site actuellement disponible.</i>
+                        <a href="https://newsocial.thiago0203.dpdns.org/"><img src="https://i.ibb.co/YstDpMX/image.png"></a>
                     </div>
                 </div>
                 <div class="WebsiteCategory">
@@ -173,7 +178,7 @@
                     <div class="WebsitesCatalog">
                         <a href="https://codetorch.net/projects/40088"><img src="https://i.ibb.co/QvL7ktFR/image.png"></a>
                         <a href="https://thiago0203.github.io/Chat/"><img src="https://i.ibb.co/8nyRFtCR/image.png"></a>
-                        <a href="https://thiagochat.netlify.app/"><img src="https://i.ibb.co/nshYWNMT/image.png"></a>
+                        <a href="https://thiagochat.netlify.app/"><img src="https://i.ibb.co/4vZrRd0/image.png"></a>
                         <a href="https://thiago0203.github.io/Kahoot/"><img src="https://thiago.tail395355.ts.net/assets/files/2026-08-28/1787918845-163509-next-kahoot.png"></a>
                         <a href="https://crypton.thiago0203.dpdns.org/"><img src="https://i.ibb.co/Ngsjrbqx/image.png"></a>
                     </div>
@@ -221,110 +226,8 @@
                 <a href="mailto:nevergonnagiveyouup.curler794@passinbox.com"><button class="btn primary">Mail</button></a>
             </div>
             <div class="ThiagoCredits">
-                <p>Image de fond de <a href="https://www.pexels.com/photo/mountain-range-in-snow-12358219/">Mickaël Martino, pexels.com</a>.
-                <br>Script de neige de <a href="https://rapidtoolset.com/fr/tool/falling-snow-generator">rapidtoolset.com</a>.</p>
+                <p>Image de fond de <a href="https://www.pexels.com/photo/stunning-night-sky-full-of-stars-35114677/">David Wilson, pexels.com</a>.</p>
             </div>
         </div>
     </body>
 </html>
-
-
-
-
-    <script>
-        (function() {
-        // Falling Snow Script Configuration
-        const config = {
-            snowflakeCount: 300,
-            snowflakeColor: "#ffffff",
-            minSize: 5,
-            maxSize: 10,
-            minSpeed: 0.5,
-            maxSpeed: 0.5,
-            opacity: 1,
-            enableWind: true,
-            windStrength: 2,
-            zIndex: 9999,
-            blurEffect: false,
-            blurAmount: 0.5,
-            animationStyle: "linear"
-        };
-
-        // Create container for snowflakes
-        const snowContainer = document.createElement('div');
-        snowContainer.id = 'falling-snow-container';
-        snowContainer.style.cssText = `
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: ${config.zIndex};
-            overflow: hidden;
-        `;
-        document.body.appendChild(snowContainer);
-
-        // Create snowflake element
-        function createSnowflake() {
-            const snowflake = document.createElement('div');
-            const size = Math.random() * (config.maxSize - config.minSize) + config.minSize;
-            const startPositionX = Math.random() * window.innerWidth;
-            const duration = (Math.random() * (config.maxSpeed - config.minSpeed) + config.minSpeed) * 10;
-            const windOffset = config.enableWind ? (Math.random() - 0.5) * config.windStrength * 100 : 0;
-
-            snowflake.style.cssText = `
-            position: absolute;
-            top: -10px;
-            left: ${startPositionX}px;
-            width: ${size}px;
-            height: ${size}px;
-            background-color: ${config.snowflakeColor};
-            border-radius: 50%;
-            opacity: ${config.opacity};
-            animation: fall-${Math.random().toString(36).substr(2, 9)} ${duration}s ${config.animationStyle} infinite;
-            ${config.blurEffect ? `filter: blur(${config.blurAmount}px);` : ''}
-            `;
-
-            // Create unique animation for each snowflake
-            const keyframeName = `fall-${Math.random().toString(36).substr(2, 9)}`;
-            const styleSheet = document.createElement('style');
-            styleSheet.textContent = `
-            @keyframes ${keyframeName} {
-                0% {
-                transform: translateY(0) translateX(0);
-                }
-                100% {
-                transform: translateY(${window.innerHeight + 10}px) translateX(${windOffset}px);
-                }
-            }
-            `;
-            document.head.appendChild(styleSheet);
-
-            snowflake.style.animationName = keyframeName;
-
-            // Reset snowflake position when animation ends
-            snowflake.addEventListener('animationiteration', () => {
-            snowflake.style.left = Math.random() * window.innerWidth + 'px';
-            });
-
-            return snowflake;
-        }
-
-        // Generate snowflakes
-        for (let i = 0; i < config.snowflakeCount; i++) {
-            const snowflake = createSnowflake();
-            // Stagger initial positions
-            snowflake.style.animationDelay = `-${Math.random() * 10}s`;
-            snowContainer.appendChild(snowflake);
-        }
-
-        // Cleanup function (optional - adds global function to remove snow)
-        window.removeSnow = function() {
-            const container = document.getElementById('falling-snow-container');
-            if (container) {
-            container.remove();
-            }
-        };
-        })();   
-    </script>
